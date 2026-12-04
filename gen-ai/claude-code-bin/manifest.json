@@ -1,53 +1,52 @@
 {
-  "version": "2.1.335",
+  "version": "2.1.336",
   "manifestSignatureEnforcement": "flag",
-  "commit": "fe3dd25ac08756325bbf665f90ef57876334df49",
-  "buildDate": "2026-12-02T20:54:42Z",
+  "commit": "ad4c1fe6f953ed0356b642591e054354ae63a035",
+  "buildDate": "2026-12-03T16:56:44Z",
   "platforms": {
     "darwin-arm64": {
       "binary": "claude",
-      "checksum": "b76fab0438c7eecafb5461d11bec1fa038268f393795bed932f3b124bb12d27c",
-      "size": 404288672
+      "checksum": "5ff7d132ea6b4c7bed79e6d51d617585a7e3dd24b69bec55904fbed685e47772",
+      "size": 410002496
     },
     "darwin-x64": {
       "binary": "claude",
-      "checksum": "7bdb1026ff9b96a0d91973a5ab07c8679b0568c1a4c7d26ac19f80e475135e10",
-      "size": 418374480
+      "checksum": "70fb2fab2743f6a33f3dc2a87161caf87d4388a80b5a62dcbb31623aa68d9a1f",
+      "size": 424221104
     },
     "linux-arm64": {
       "binary": "claude",
-      "checksum": "118fd760c9d782a5068216f28fb5c6f47cdfe14cec629c9236685a96670dc6c8",
-      "size": 402974288
+      "checksum": "5b207a0c4799f8bc968e43015ea783449df6467bd5b4e44b565d199afaad1267",
+      "size": 408675840
     },
     "linux-x64": {
       "binary": "claude",
-      "checksum": "bddfd8542422b9ffa26d9d21e5cad439fa825a211ec471cbe36b79ba51fbd848",
-      "size": 420069944
+      "checksum": "5d3404165dbce2799e52375361a3704151c927cdb1c7d2b42ec7847aa21f26da",
+      "size": 425918952
     },
     "linux-arm64-musl": {
       "binary": "claude",
-      "checksum": "9b9e21fbe655f56f7fea3e6f8468f5d44ddc5c8cea6b5cae9a41b44f23e18a94",
-      "size": 390691560
+      "checksum": "1ab077d1d4e4ad91b434d93e1dbf000532f9e51d300b6a1b229a9da6a8207848",
+      "size": 396193704
     },
     "linux-x64-musl": {
       "binary": "claude",
-      "checksum": "bfbda2197e643fe7278931eefae559bb0f3416dba03e567fbf2465e26d78b5f0",
-      "size": 404577040
+      "checksum": "33965529a70ffe7633b6c1802b93c03825405941fc72fda0659eac108c9254b5",
+      "size": 410173400
     },
     "win32-x64": {
       "binary": "claude.exe",
-      "checksum": "4aae08c238a535bc3671ef0d0745a18dafe5f237c008b33bbb48b7b27bfecd49",
-      "size": 422021280
+      "checksum": "a0bbd1c23cde505be284a30ff06a2c2bb428a61d7fe0dbc3484c622b9e02508c",
+      "size": 378655904
     },
     "win32-arm64": {
       "binary": "claude.exe",
-      "checksum": "1addca21ce7fcb784706b04b75c5c19913b6cecbb41b22e693f8b3dc11867558",
-      "size": 408004768
+      "checksum": "04cc9d77db4b0fdb0329b4c8db9b41be58f6531c0c230f64e45e948d79fcc680",
+      "size": 413644960
     }
   },
   "sdkCompat": {
     "testedWrapperVersions": [
-      "0.3.303",
       "0.3.304",
       "0.3.305",
       "0.3.306",
@@ -76,7 +75,8 @@
       "0.3.331",
       "0.3.332",
       "0.3.333",
-      "0.3.334"
+      "0.3.334",
+      "0.3.335"
     ],
     "harnessSchema": 1
   }
